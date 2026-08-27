@@ -11,6 +11,7 @@ const obtenerMascotaPorId = (req,res) => {
     if(!mascota){
         return res.status(404).json({mensaje:"Mascota no encontrada"})
     }
+    res.status(201).json(mascota);
 };
 const crearMascota = (req,res) => {
     const {nombre,especie,edad,adoptado} = req.body;
